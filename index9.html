@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>traffic.html</title>
+</head>
+<body>
+    <h2>Traffic violation</h2>
+    <form action="/fines">
+    
+        username:<input type="text" required min_length="5" max_length="8"/><br><br>
+        mobile number:<input type="text" required pattern="[6-9] [/d]{9}"/><br><br>
+        vehicle number:<input type="text" required pattern="KA[\d]{2}[\w]{2}[\d]{4}"/>
+        <input type="submit" value="fine details"/>
+
+    </form>
+</body>
+</html>
